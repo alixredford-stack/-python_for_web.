@@ -1,10 +1,10 @@
 {% extends 'layout.html' %} {% block content %}
 <div class="container">
-  <h1>Bienvenue sur {{name}}</h1>
+  <h1>Welcome to {{name}}</h1>
   <p>
-    Cette application nettoie les textes et analyse le nombre de mots, de caractères et
-    les mots les plus fréquents dans le texte. Essayez-la en cliquant sur analyseur de texte dans le
-    menu. Vous avez besoin des technologies suivantes pour construire cette application web :
+    This application analyses the number of words, characters, most frequent words and word
+    variety (lexical density) in the text. Check it out by clicking text analyzer at the menu. You
+    need the following technologies to build this web application:
   </p>
   <ul class="tech-lists">
     {% for tech in techs %}
