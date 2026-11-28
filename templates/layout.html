@@ -7,10 +7,7 @@
       href="https://fonts.googleapis.com/css?family=Lato:300,400|Nunito:300,400|Raleway:300,400,500&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="{{ url_for('static', filename='css/main.css') }}"
-    />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css', v=2) }}" />
     {% if title %}
     <title>30 Days of Python - {{ title}}</title>
     {% else %}
